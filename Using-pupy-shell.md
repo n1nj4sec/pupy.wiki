@@ -72,13 +72,13 @@ killme = pyexec -c 'import os;os.kill(os.getpid(),9)'
 ```
 
 ##Jobs
-Jobs are commands running in background.
+Jobs are commands running in the background.
 Some modules like socks5proxy or portfwd automatically starts as jobs, but all modules can be run as jobs when used with the --bg argument
 ```code
 >> run --bg shell_exec 'tasklist /V'
 [%] job < shell_exec ['tasklist /V'] > started in background !
 ```
---bg switch is typically used when you want to execute a long command/module and want the result later while having the shell still functionning   
+The --bg switch is typically used when you want to execute a long command/module and want the result later while having the shell still functioning   
 The jobs output can be retrieved at any moment by using the jobs -p command. From the "jobs" command you can also list jobs status and kill jobs
 ```code
 >> jobs 
