@@ -25,7 +25,7 @@ optional arguments:
 Nearly all commands and modules in pupy have custom auto-completion. So if you are wondering what you need to type just press TAB
 ```code
 >> run 
-__pycache__         getsystem           load_package        msgbox              ps                  shell_exec          
+getsystem           load_package        msgbox              ps                  shell_exec          
 download            interactive_shell   memory_exec         persistence         pyexec              shellcode_exec      
 exit                keylogger           migrate             port_scan           pyshell             socks5proxy         
 get_info            linux_pers          mimikatz            portfwd             screenshot          upload              
