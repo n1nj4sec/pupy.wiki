@@ -21,7 +21,8 @@ The `simple` launcher doesn't do anything special before connecting to the serve
 The `auto_proxy` launcher will try to connect directly to the server. But if it fails, it will try to find the proxy configuration by various methods depending on the OS and attempt to connect using each potential proxy found. 
 
 ## the transports
-The transport define what protocol pupy will use to exfiltrate. Transports are usually customizable through the launcher options. The default transport used if none is supplied is tcp_ssl. Note that Pupy is compatible with obfsproxy's awesome transports like [obfs3](https://gitweb.torproject.org/pluggable-transports/obfsproxy.git/tree/doc/obfs3/obfs3-protocol-spec.txt) or [scramblesuit](http://www.cs.kau.se/philwint/scramblesuit/).
+The transport define what protocol pupy will use to exfiltrate. Transports are usually customizable through the launcher options. The default transport used if none is supplied is tcp_ssl.   
+Note that Pupy is compatible with obfsproxy's awesome transports like [obfs3](https://gitweb.torproject.org/pluggable-transports/obfsproxy.git/tree/doc/obfs3/obfs3-protocol-spec.txt) or [scramblesuit](http://www.cs.kau.se/philwint/scramblesuit/).
 
 ##generate binaries
 pp.py can be run on windows, linux and osx directly if the dependencies are in the python path. However some functionalities won't work like the process migration that needs the compiled binaries to work on windows.
