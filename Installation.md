@@ -1,6 +1,7 @@
-On kali linux 2.0 you just needs the following dependencies :
+Tested on kali linux 2.0
 #Installation
 ```bash
+git clone --recursive git://github.com/n1nj4sec/pupy.git pupy
 pip install rpyc
 pip install pefile 
 pip install pycrypto
