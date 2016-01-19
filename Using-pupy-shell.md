@@ -22,7 +22,7 @@ optional arguments:
                       platform;print platform.uname()'
 ```
 ## Use the completion !
-Nearly all commands and modules in pupy have custom auto-completion. So if you are wondering what you need to type just press <TAB>
+Nearly all commands and modules in pupy have custom auto-completion. So if you are wondering what you need to type just press TAB
 ```code
 >> run 
 __pycache__         getsystem           load_package        msgbox              ps                  shell_exec          
