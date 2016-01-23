@@ -56,7 +56,7 @@ jar signed.
 binary generated with config :
 OUTPUT_PATH = /opt/pupy/pupy.apk
 LAUNCHER = 'simple'
-LAUNCHER_ARGS = ['--host', '192.168.1.161:443']
+LAUNCHER_ARGS = ['--host', '192.168.2.131:443']
 OFFLINE_SCRIPT = None
 ```
 
