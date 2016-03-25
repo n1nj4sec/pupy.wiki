@@ -62,10 +62,10 @@ OFFLINE_SCRIPT = None
 
 ###on linux
 ```bash
-pyinstaller --onefile /full_path/pupy/pupy/pp.py
+pyinstaller --hidden-import uuid --onefile /full_path/pupy/pupy/pp.py
 ```
 
 ###on osx
 ```bash
-pyinstaller --onefile /full_path/pupy/pupy/pp.py
+pyinstaller --hidden-import uuid --onefile /full_path/pupy/pupy/pp.py
 ```
