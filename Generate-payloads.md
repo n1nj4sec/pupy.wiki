@@ -65,5 +65,4 @@ You can package a standalone binary using pyinstaller. You may need the followin
 - uuid
 - pty
 - tty
-- posix
 
