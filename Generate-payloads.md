@@ -60,12 +60,10 @@ LAUNCHER_ARGS = ['--host', '192.168.2.131:443']
 OFFLINE_SCRIPT = None
 ```
 
-###on linux
-```bash
-pyinstaller --hidden-import uuid --onefile /full_path/pupy/pupy/pp.py
-```
+###on linux & OSX
+You can package a standalone binary using pyinstaller. You may need the following hidden imports in your .spec file :
+- uuid
+- pty
+- tty
+- posix
 
-###on osx
-```bash
-pyinstaller --hidden-import uuid --onefile /full_path/pupy/pupy/pp.py
-```
