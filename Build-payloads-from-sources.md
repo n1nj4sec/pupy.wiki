@@ -1,3 +1,5 @@
+#Windows exe/reflective DLL
+TODO
 #Android apk :
 pupy apk for android is packaged with kivy and buildozer.  
 ##step 1:  
