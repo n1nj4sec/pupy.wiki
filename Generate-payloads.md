@@ -30,9 +30,12 @@ pp.py can be run on windows, linux and osx directly if the dependencies are in t
 To generate binaries on windows you can use the precompiled binaries templates :
 ```bash
 $ ./pupygen.py -h
-usage: pupygen.py [-h] [-f {exe_x86,exe_x64,dll_x86,dll_x64}] [-o OUTPUT]
-                  [-s OFFLINE_SCRIPT]
+usage: pupygen.py [-h]
+                  [-f {apk,exe_x86,exe_x64,dll_x86,dll_x64,py,py_oneliner}]
+                  [-o OUTPUT] [-s SCRIPTLET] [-l] [--randomize-hash]
+                  [--debug-scriptlets]
                   {simple,auto_proxy} ...
+
 $ ./pupygen.py simple -h
 usage: simple [-h] --host <host:port>
                   [--transport {obfs3,tcp_cleartext,tcp_ssl,tcp_base64,scramblesuit}]
@@ -42,7 +45,7 @@ binary generated with config :
 OUTPUT_PATH = /opt/pupy/pupy/pupyx86.exe
 LAUNCHER = 'simple'
 LAUNCHER_ARGS = ['--host', '192.168.2.131:443']
-OFFLINE_SCRIPT = None
+SCRIPTLETS = []
 ```
 pupygen.py can embed an offline script with the exe/dll you generate. This script will be executed before connecting back and can be used to add some offline capabilities like adding persistence through registry, checking for sandboxed environment, ... etc
 
@@ -57,7 +60,7 @@ binary generated with config :
 OUTPUT_PATH = /opt/pupy/pupy.apk
 LAUNCHER = 'simple'
 LAUNCHER_ARGS = ['--host', '192.168.2.131:443']
-OFFLINE_SCRIPT = None
+SCRIPTLETS = []
 ```
 
 ###on linux & OSX
