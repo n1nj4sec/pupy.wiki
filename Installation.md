@@ -1,7 +1,7 @@
 Tested on kali linux 2.0
 #Installation
 ```bash
-git clone git://github.com/n1nj4sec/pupy.git pupy
+git clone https://github.com/n1nj4sec/pupy.git pupy
 git submodule init
 git submodule update --depth 1
 cd pupy
