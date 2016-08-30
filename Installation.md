@@ -3,8 +3,9 @@ Tested on kali linux 2.0
 ```bash
 git clone https://github.com/n1nj4sec/pupy.git pupy
 cd pupy
+git submodule update --init --depth 1 payload_templates
 git submodule init
-git submodule update --depth 1
+git submodule update
 pip install -r requirements.txt
 ```
 ##Troubleshooting
