@@ -1,7 +1,7 @@
 #Windows exe/reflective DLL
 ```
 ## cross compile with wine && vcpp
-```
+```bash
 cd client/sources
 ./buildenv.sh
 ./build.sh
