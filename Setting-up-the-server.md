@@ -1,9 +1,11 @@
 # Using docker
-```mkdir /tmp/pupy
+```
+mkdir /tmp/pupy
 docker run -d --name pupy -p 2022:22 -p 8080:8080 -v /tmp/pupy:/projects alxchk/pupy:unstable
 mkdir -p /tmp/pupy/keys
 cat ~/.ssh/id_rsa.pub >/tmp/pupy/keys/authorized_keys
-ssh -p 2022 pupy@127.0.0.1```
+ssh -p 2022 pupy@127.0.0.1
+```
 
 # The server
 To start the server, you can simply start pupysh.py on the correct port with the correct transport
