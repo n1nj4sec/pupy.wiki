@@ -16,7 +16,7 @@ from pupylib.PupyModule import *
 
 __class_name__="MsgBoxPopup"
 
-@compatibility("windows")
+@config(cat="troll", tags=["message","popup"])
 class MsgBoxPopup(PupyModule):
 	""" Pop up a custom message box """
 	dependencies=["pupwinutils.msgbox"]
@@ -31,6 +31,7 @@ class MsgBoxPopup(PupyModule):
 		self.log("message box popped !")
 ```
 and that's it, we have a fully functional module :)
+This module is only compatible with windows, you can check the same module in the project to see how it's implemented to manage multi-os compatibility.
 
 ```bash
 >> run msgbox -h
