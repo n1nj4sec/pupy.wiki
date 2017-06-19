@@ -5,7 +5,7 @@ All available launchers, transports and scriptlets can be seen using the command
 $ python pupygen.py -l
 ```
 
-## the launchers
+## Launchers
 Pupy launchers is an abstraction layer to change the behavior of pupy clients before the connection starts.
 You can list available launchers with the command :
 
@@ -13,13 +13,13 @@ The `connect` launcher doesn't do anything special before connecting to the serv
 The `bind` launcher works like the connect launcher but the server needs to connect on the client
 The `auto_proxy` launcher will try to connect directly to the server. But if it fails, it will try to find the proxy configuration by various methods depending on the OS and attempt to connect using each potential proxy found. 
 
-## the transports
+## Transport Types
 The transport define what protocol pupy will use to exfiltrate. Transports are usually customizable through the launcher options. The default transport used if none is supplied is ssl.   
 Note that Pupy is compatible with obfsproxy's awesome transports like [obfs3](https://gitweb.torproject.org/pluggable-transports/obfsproxy.git/tree/doc/obfs3/obfs3-protocol-spec.txt) or [scramblesuit](http://www.cs.kau.se/philwint/scramblesuit/).
 
-## generate binaries
+## Generate Binaries
 payload.py (generated with ./pupygen.py -f py) can be run on windows, linux and osx directly. All dependencies and chosen scriptlets are embedded. However some functionalities won't work on windows like the process migration which needs the compiled binaries.
-### on windows
+### On Windows
 To generate binaries on windows you can use the precompiled binaries templates :
 ```bash
 $ usage: pupygen.py [-h]
@@ -31,7 +31,7 @@ $ usage: pupygen.py [-h]
                   [--debug-scriptlets] [--debug] [--workdir WORKDIR]
                   [{bind,auto_proxy,dnscnc,connect}] ...
 
-Generate payloads for windows, linux, osx and android.
+### Generate payloads for Windows, Linux, OSX and Android.
 
 positional arguments:
   {bind,auto_proxy,dnscnc,connect}
