@@ -92,6 +92,10 @@ print the job current output before killing it
 -p <job_id>, --print-output <job_id>
 						print a job output
 ```
+Regular jobs can be set in Linux/Unix environments by running your pupysh.py script inside the Screen utility. You can then setup cronjobs to run the below command at whatever intervals you require, this essentially pastes the input after the word 'stuff' into the screen session. Replace 1674 with the ID of your screen session, the echo command is the Enter key being pressed. 
+```code
+screen -S 1674 -X stuff 'this is an example command'$(echo -ne '\015')
+
 ##Handle multiple clients connected
 By default pupy launch every module you run on all connected clients. This allows for example to run mimikatz on all connected clients and dump passwords everywhere in one command
 ```code
