@@ -3,6 +3,7 @@ Tested on kali linux 2.0
 ```bash
 git clone https://github.com/n1nj4sec/pupy.git pupy
 cd pupy
+git checkout master
 git submodule init
 git submodule update
 pip install -r pupy/requirements.txt
