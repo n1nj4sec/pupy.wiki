@@ -14,3 +14,5 @@ tar xvf payload_templates.txz && mv payload_templates/* pupy/payload_templates/ 
 
 Remove ```pyautogui``` from requirements.txt before the ```pip install -r pupy/requirements.txt``` command.
 
+Some modules may not work if installed on a headless server
+
