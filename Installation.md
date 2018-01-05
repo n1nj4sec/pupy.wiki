@@ -9,3 +9,8 @@ pip install -r pupy/requirements.txt
 wget https://github.com/n1nj4sec/pupy/releases/download/latest/payload_templates.txz
 tar xvf payload_templates.txz && mv payload_templates/* pupy/payload_templates/ && rm payload_templates.txz && rm -r payload_templates
 ```
+
+# Installation without GUI (IE Ubuntu Server)
+
+Remove ```pyautogui``` from requirements.txt before the ```pip install -r pupy/requirements.txt``` command.
+
