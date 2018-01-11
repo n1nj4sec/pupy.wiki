@@ -94,7 +94,7 @@ pupygen.py can embed offline scriptlets with the exe/dll you generate. These scr
 
 ### On Android
 ```bash
-$ ./pupygen.py -f apk connect --host 192.168.2.131:443
+$ ./pupygen.py -O android connect --host 192.168.2.131:443
 [+] packaging the apk ... (can take a 10-20 seconds)
 ...
 jar signed.
