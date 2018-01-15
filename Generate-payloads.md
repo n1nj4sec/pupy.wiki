@@ -11,7 +11,7 @@ You can list available launchers with the command :
 
 The `connect` launcher doesn't do anything special before connecting to the server using the configured transport.
 The `bind` launcher works like the connect launcher but the server needs to connect on the client.
-The `auto_proxy` launcher will try to connect directly to the server. But if it fails, it will try to find the proxy configuration by various methods depending on the OS and attempt to connect using each potential proxy found. 
+The `auto_proxy` launcher will try to connect directly to the server, but if it fails, it will try to find the proxy configuration by various methods depending on the OS and attempt to connect using each potential proxy found. 
 
 ## Transport Types
 The transport define what protocol pupy will use to exfiltrate. Transports are usually customizable through the launcher options. The default transport used if none is supplied is ssl.   
