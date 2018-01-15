@@ -1,4 +1,4 @@
-The "client" hereafter refers to pupy's payload (payload.py) running on the target, independently of who initiate the connection (bind or reverse shell).
+The "client" here refers to pupy's payload running on the victim, and the "server" here refers to the pupy's payload running on the attacker. independently of who initiate the connection (bind or reverse shell).
 
 All available launchers, transports and scriptlets can be seen using the command : 
 ```bash
