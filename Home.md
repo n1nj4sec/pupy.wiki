@@ -1,3 +1,6 @@
+# Important Notice:
+The main branch is currently unmaintained. For the latest semi-working version, please use https://github.com/alxchk/pupy
+
 # Pupy
 Pupy is an opensource multiplatform Remote Administration Tool.   
 Pupy can be built to a classic executable, an apk, a pure python file (that can be loaded remotely from a python one-liner), a reflective DLL ... Some of these methods does not leave any trace on disk.  
