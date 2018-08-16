@@ -1,7 +1,9 @@
-# Important Notice:
-The main branch is currently unmaintained. For the latest semi-working version, please use https://github.com/alxchk/pupy
+# Installation TL;DR:
+The Debian 9 installation instructions are currently broken. For the simplest, I-don't-care-make-the-thing-work solution, it is best to use the docker container.
 
-For working installation instructions, please see alxchk version of the wiki, https://github.com/alxchk/pupy/wiki
+`docker pull alxchk/pupy:unstable`
+
+The docker version is not guaranteed to work.
 
 # Pupy
 Pupy is an opensource multiplatform Remote Administration Tool.   
