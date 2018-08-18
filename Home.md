@@ -3,13 +3,13 @@ Pupy is an open source multi-platform remote administration tool and post-exploi
 
 It is written in python, and can load the python interpreter from memory, and load any python module remotely from memory.
 
-Pupy can be used for various purposes : 
-- security research
-- education
-- pentesting
-- administration
-- projects and developments around privacy in python that require very low disk footprints
-- ...
+Potential uses of Pupy:
+- Security research
+- Education
+- Penetration testing
+- Administration
+- Privacy focused python projects requiring low disk footprints
+- And more...
 
 ## Doc
 If you are looking for documentation, read the different pages in this wiki
