@@ -18,6 +18,7 @@ The original instructions that these are based on can be found [here](https://do
 The following commands should be executed as the root user:
 
 ```
+apt-get update && apt-get install curl -y
 curl -fsSL https://get.docker.com > docker_installer.sh
 chmod +x && ./docker_installer.sh
 ```
