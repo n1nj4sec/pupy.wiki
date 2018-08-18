@@ -10,6 +10,3 @@ Potential uses of Pupy:
 - Administration
 - Privacy focused python projects requiring low disk footprints
 - And more...
-
-## Doc
-If you are looking for documentation, read the different pages in this wiki
