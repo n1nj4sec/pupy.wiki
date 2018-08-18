@@ -23,3 +23,24 @@ For the most current information, please reference [Docker's official supported 
 4. (Optional) If you wish to be able to execute Docker as a user other than root, run: `usermod -aG docker user`
 5. Once the Docker installation completes, run `docker pull alxchk/pupy:unstable` to pull the Pupy docker image.
 6. Start pupy in a Docker container: `docker run -it --entrypoint bash --name pupy -p 8443:8443 alxchk/pupy:unstable`
+7. Change directory to `/opt/pupy` and execute `./pupysh.py` to start the server.
+8. Provide a password to encrypt configuration when prompted.
+9. You have now successfully installed Pupy.
+
+# Temporarily exiting the Docker container shell
+
+To detach from the current container:
+- Hit Ctrl+p and Ctrl+q
+
+To attach to the container again:
+- Type `docker attach pupy`
+
+# Shutting down Pupy
+
+If you would like to safely shut down the Pupy server and Docker container, please do the following:
+1. Type `exit` in Pupy shell.
+2. Type `exit` at the Docker prompt to stop the container.
+
+Alternatively:
+1. Hit Ctrl+p and Ctrl+q to escape the docker container shell.
+2. Type `docker stop pupy` to shutdown the container.
