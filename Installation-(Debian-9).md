@@ -15,8 +15,7 @@ The agent (2) and OS/CPU Python libraries (3) should be built using a special [e
 ## Docker
 The original instructions that these are based on can be found [here](https://docs.docker.com/install/linux/docker-ce/debian/#set-up-the-repository).
 
-The following commands should be executed as the root user:
-
+**The following commands should be executed as the root user:**
 ```
 apt-get update && apt-get install curl -y
 curl -fsSL https://get.docker.com > docker_installer.sh
@@ -32,8 +31,7 @@ usermod -aG docker <username>
 ```
 
 ## Pupysh system-wide dependencies
-
-**Next commands should be executed with user root.**
+**The following commands should be executed as the root user:**
 
 ```
 apt-get install git libssl1.0-dev libffi-dev python-dev \
@@ -41,17 +39,15 @@ apt-get install git libssl1.0-dev libffi-dev python-dev \
 ```
 
 ## Pupy setup 
+**The following commands should be executed as a non-root user:**
 
-**Next commands should be executed with non-root user.**
-
-The script `pupy/create-workspace.py` will create virutalenv in selected folder (pupyws in our example).
-The script also will create symlinks to pupysh at `~/.local/bin`.
+The script `pupy/create-workspace.py` will create a Python virutalenv in the selected folder (pupyws in our example). The script also will create symlinks to pupysh at `~/.local/bin`.
 
 ```
 git clone --recursive https://github.com/alxchk/pupy
 cd pupy && ./create-workspace.py pupyws
 ```
 
-After sucessfull deployment pupy can be used in next ways:
+After successful deployment Pupy can be used in the following ways:
 1. `export PATH=$PATH:~/.local/bin; pupysh`
 2. `pupyws/bin/pupysh`
