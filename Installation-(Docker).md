@@ -20,4 +20,5 @@ For the most current information, please reference [Docker's official supported 
 1. Download the Docker installer script with: `curl -fsSL https://get.docker.com > docker_installer.sh`
 2. Before executing the file, please verify that the content has not been tampered with in transit, as there is no automatic integrity checking.
 3. As root, run: `chmod +x && ./docker_installer.sh`
-4. Once the Docker installation completes, run `docker pull alxchk/pupy:unstable` to pull the Pupy docker image.
+4. (Optional) If you wish to be able to execute Docker as a user other than root, run: `usermod -aG docker user`
+5. Once the Docker installation completes, run `docker pull alxchk/pupy:unstable` to pull the Pupy docker image.
