@@ -24,7 +24,7 @@ add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/debian $(
 apt-get update && apt-get install docker-ce
 ```
 
-For the following command, the actual username should be substituted for username.
+For the following command, the actual username should be substituted for `<username>`.
 
 ```
 usermod -aG docker <username>
