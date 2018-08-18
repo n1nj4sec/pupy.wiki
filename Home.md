@@ -1,14 +1,7 @@
-# Installation TL;DR:
-The Debian 9 installation instructions are currently broken. For the simplest, I-don't-care-make-the-thing-work solution, it is best to use the docker container.
+# Pupy Overview:
+Pupy is an open source multi-platform remote administration tool and post-exploitation framework. It is highly modular, supporting a wide range of operating systems, payload formats and network transports. It is capable of executing entirely from memory and leaving no trace on disk. 
 
-`docker pull alxchk/pupy:unstable`
-
-The docker version is not guaranteed to work.
-
-# Pupy
-Pupy is an opensource multiplatform Remote Administration Tool.   
-Pupy can be built to a classic executable, an apk, a pure python file (that can be loaded remotely from a python one-liner), a reflective DLL ... Some of these methods does not leave any trace on disk.  
-Pupy can load the python interpreter from memory and load any python module remotely from memory (.py, .pyc, .pyd).   
+It is written in python, and can load the python interpreter from memory, and load any python module remotely from memory. (.py, .pyc, .pyd).   
 You can then access objects on the client side from the serverside transparently with the awesome [rpyc](https://github.com/tomerfiliba/rpyc) library.   
 Pupy can be used for various purposes : 
 - security research
