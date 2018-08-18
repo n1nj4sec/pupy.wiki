@@ -19,7 +19,10 @@ The following commands should be executed as the root user:
 
 ```
 curl -fsSL https://get.docker.com > docker_installer.sh
+chmod +x && ./docker_installer.sh
 ```
+
+Before executing the file, please verify that the content has not been tampered with in transit, as there is no automatic integrity checking.
 
 For the following command, the actual username should be substituted for `<username>`.
 
