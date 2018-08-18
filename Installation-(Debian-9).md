@@ -30,7 +30,7 @@ For the following command, the actual username should be substituted for `<usern
 usermod -aG docker <username>
 ```
 
-## pupysh system-wide dependencies
+## Pupysh system-wide dependencies
 
 **Next commands should be executed with user root.**
 
@@ -39,7 +39,7 @@ apt-get install git libssl1.0-dev libffi-dev python-dev \
 	python-pip tcpdump python-virtualenv
 ```
 
-## pupy setup 
+## Pupy setup 
 
 **Next commands should be executed with non-root user.**
 
