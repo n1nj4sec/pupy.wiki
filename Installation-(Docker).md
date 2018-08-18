@@ -4,7 +4,7 @@ The recommended way to install Pupy is via Docker. With Docker, it should be pos
 
 > Docker is a software platform that allows you to build, test, and deploy applications quickly. Docker packages software into standardized units called containers that have everything the software needs to run including libraries, system tools, code, and runtime. Using Docker, you can quickly deploy and scale applications into any environment and know your code will run.
 
-# Docker Supported Platforms:
+## Docker Supported Platforms:
 - Windows 10
 - Mac
 - CentOS
@@ -16,7 +16,7 @@ We only maintain installation instructions for Debian-based Linux hosts. Please 
 
 For the most current information, please reference [Docker's official supported platforms](https://docs.docker.com/install/#supported-platforms).
 
-# Installation:
+## Installation:
 1. Download the Docker installer script with: `curl -fsSL https://get.docker.com > docker_installer.sh`
 2. Before executing the file, please verify that the content has not been tampered with in transit, as there is no automatic integrity checking.
 3. As root, run: `chmod +x && ./docker_installer.sh`
@@ -45,3 +45,8 @@ If you would like to safely shut down the Pupy server and Docker container, plea
 Alternatively:
 1. Hit Ctrl+p and Ctrl+q to escape the docker container shell.
 2. Type `docker stop pupy` to shutdown the container.
+
+## Starting Pupy
+1. `docker start pupy`
+2. `docker attach pupy`
+3. Change directory to `/opt/pupy` and execute `./pupysh.py` to start the server.
