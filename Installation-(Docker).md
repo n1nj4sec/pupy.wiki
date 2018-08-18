@@ -50,3 +50,11 @@ Alternatively:
 1. `docker start pupy`
 2. `docker attach pupy`
 3. Change directory to `/opt/pupy` and execute `./pupysh.py` to start the server.
+
+# Additional notes:
+
+These instructions are only a brief overview of some of the possible docker commands and configurations. If you are not familiar with the platform, it is highly recommended to review the [documentation](https://docs.docker.com/get-started/).
+
+## Docker Compose
+
+In the future, installation will be highly automated via Docker Compose.
