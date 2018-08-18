@@ -12,7 +12,7 @@ The recommended way to install Pupy is via Docker. With Docker, it should be pos
 - Fedora
 - Ubuntu
 
-We only maintain installation instructions for Debian-based Linux. Please adapt these instructions for all other platforms. 
+We only maintain installation instructions for Debian-based Linux hosts. Please adapt these instructions for all other platforms. 
 
 For the most current information, please reference [Docker's official supported platforms](https://docs.docker.com/install/#supported-platforms).
 
