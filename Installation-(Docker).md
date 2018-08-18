@@ -27,7 +27,8 @@ For the most current information, please reference [Docker's official supported 
 8. Provide a password to encrypt configuration when prompted.
 9. You have now successfully installed Pupy.
 
-# Temporarily exiting the Docker container shell
+# Docker usage:
+## Temporarily exiting the Docker container shell
 
 To detach from the current container:
 - Hit Ctrl+p and Ctrl+q
@@ -35,7 +36,7 @@ To detach from the current container:
 To attach to the container again:
 - Type `docker attach pupy`
 
-# Shutting down Pupy
+## Shutting down Pupy
 
 If you would like to safely shut down the Pupy server and Docker container, please do the following:
 1. Type `exit` in Pupy shell.
