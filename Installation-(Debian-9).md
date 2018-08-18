@@ -1,28 +1,33 @@
 # High level overview
 
-To use pupy three major parts required:
-1. Management software (server side) - **pupysh**
-2. Agent software (client side) - pupy/payload_templates/*pupy*.*
-3. Python libraries for various OS/CPU combinations - pupy/payload_templates/*OS*-*CPU*.zip
+Three major components are required to use Pupy:
+1. Management software (server side)
+     - `pupysh`
+2. Agent software (client side)
+     - `pupy/payload_templates/*pupy*.*`
+3. Python libraries for various OS/CPU combinations
+     - `pupy/payload_templates/*OS*-*CPU*.zip`
 
-(1) written in python, so only python extensions and C libs/headers required to build them should be installed.
+(1) The server is written in python, so only the python extensions and C libraries/headers required to build them should be installed.
 
-(2) and (3) should be built using special [environment](https://github.com/alxchk/docker-old-tc) to be able to work with wide ABI combinations. The environment requires docker.
+The agent (2) and OS/CPU Python libraries (3) should be built using a special [environment](https://github.com/alxchk/docker-old-tc) to be able to work with many ABI combinations. The environment requires docker.
 
 ## Docker
+The original instructions that these are based on can be found [here](https://docs.docker.com/install/linux/docker-ce/debian/#set-up-the-repository).
 
-**Next commands should be executed with user root.**
-
-[Original instructions](https://docs.docker.com/install/linux/docker-ce/debian/#set-up-the-repository).
-
-The actual username should be used instead of `user` argument.
+The following commands should be executed as the root user:
 
 ```
 apt-get install apt-transport-https ca-certificates curl gnupg2 software-properties-common
 curl -fsSL https://download.docker.com/linux/debian/gpg | apt-key add -
 add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/debian $(lsb_release -cs) stable"
 apt-get update && apt-get install docker-ce
-usermod -aG docker user
+```
+
+For the following command, the actual username should be substituted for username.
+
+```
+usermod -aG docker <username>
 ```
 
 ## pupysh system-wide dependencies
