@@ -19,7 +19,7 @@ The original instructions that these are based on can be found [here](https://do
 ```
 apt-get update && apt-get install curl -y
 curl -fsSL https://get.docker.com > docker_installer.sh
-chmod +x && ./docker_installer.sh
+chmod +x ./docker_installer.sh && ./docker_installer.sh
 ```
 
 Before executing the file, please verify that the content has not been tampered with in transit, as there is no automatic integrity checking.
