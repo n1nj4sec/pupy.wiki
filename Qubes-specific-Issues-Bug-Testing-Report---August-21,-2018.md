@@ -53,4 +53,8 @@ Result:
 
 Note: Change to `client/sources/build-docker.sh` is meant to solve issue 1. Does not solve crashing issue.
 
-7. (Proposed) Reboot computer, potentially assign the VM a fixed amount of RAM.
+7. Run `qvm-prefs -s <vm-name> kernelopts "nopat vsyscall=emulate"` from Dom0 to enable vsyscall in VM.
+8. Revert changes to `client/sources/build-docker.sh`.
+9. Run: `./create-workspace.py pupyws`
+
+?. (Proposed) Reboot computer, potentially assign the VM a fixed amount of RAM.
