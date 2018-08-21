@@ -32,3 +32,8 @@ Result:
 ```
 
 Followed by the VM crashing.
+
+2. Replaced line 20 in `pupy/client/sources-linux/build-docker.sh` with `strace -ff -o python-log $PYTHON -m pip install --upgrade pip`.
+3. Run: `./create-workspace.py pupyws`
+
+Result: 
