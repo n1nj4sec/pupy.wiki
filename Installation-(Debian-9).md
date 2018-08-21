@@ -27,9 +27,9 @@ https://wiki.archlinux.org/index.php/kernel_parameters
 
 https://help.ubuntu.com/community/BootOptions
 
-**----- END IMPORTANT -----**
-
  https://einsteinathome.org/content/vsyscall-now-disabled-latest-linux-distros
+
+**----- END IMPORTANT -----**
 
 
 
