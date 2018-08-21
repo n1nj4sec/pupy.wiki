@@ -36,4 +36,9 @@ Followed by the VM crashing.
 2. Replaced line 20 in `pupy/client/sources-linux/build-docker.sh` with `strace -ff -o python-log $PYTHON -m pip install --upgrade pip`.
 3. Run: `./create-workspace.py pupyws`
 
-Result: 
+Result:
+- `client/sources/build-docker.sh: 20: client/sources/build-docker.sh: strace: not found`
+- However, install runs normally for a bit before the next crash.
+
+4. Run `sudo apt install strace`
+5. Run: `./create-workspace.py pupyws`
