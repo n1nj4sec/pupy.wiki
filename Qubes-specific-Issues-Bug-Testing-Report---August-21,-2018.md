@@ -42,3 +42,13 @@ Result:
 
 4. Run `sudo apt install strace`
 5. Run: `./create-workspace.py pupyws`
+
+Result: Same as last result.
+
+6. Change strace to /usr/bin/strace in line 20 from `pupy/client/sources-linux/build-docker.sh`.
+
+Result:
+- `client/sources/build-docker.sh: 20: client/sources/build-docker.sh: strace: not found`
+- Install runs normally for a bit before the next crash (slightly longer this time).
+
+7. (Proposed) Reboot computer, potentially assign the VM a fixed amount of RAM.
