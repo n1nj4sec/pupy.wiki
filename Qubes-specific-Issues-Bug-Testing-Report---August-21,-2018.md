@@ -11,7 +11,7 @@ There are two issues:
 Note: This page is a work in progress. _Do not delete._
 # Exact steps to replicate environment:
 
-- Create fully updated Debian 9 Qubes PV VM with a docker install.
+- Create fully updated Debian 9 Qubes PV VM with a docker install on Qubes 3.2.
 - Install dependencies from the [installation page](https://github.com/n1nj4sec/pupy/wiki/Installation-(Debian-9)) for Debian 9.
 - Clone repository with: `git clone --recursive https://github.com/alxchk/pupy`
 
