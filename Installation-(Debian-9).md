@@ -13,6 +13,26 @@ Three major components are required to use Pupy:
 The agent (2) and OS/CPU Python libraries (3) should be built using a special [environment](https://github.com/alxchk/docker-old-tc) to be able to work with many ABI combinations. The environment requires docker.
 
 ## Docker
+
+**----- BEGIN IMPORTANT -----**
+
+To make client as much compatible as possible it builds with **very** old toolchain. 
+This toolchain **requires vsyscall support**.
+
+You can read what is this [here](https://lwn.net/Articles/446528/).
+
+In case you are using recent kernel you need to pass `vsyscall=emulate` to your kernel command line.
+
+https://wiki.archlinux.org/index.php/kernel_parameters
+
+https://help.ubuntu.com/community/BootOptions
+
+**----- END IMPORTANT -----**
+
+ https://einsteinathome.org/content/vsyscall-now-disabled-latest-linux-distros
+
+
+
 The original instructions that these are based on can be found [here](https://docs.docker.com/install/linux/docker-ce/debian/#set-up-the-repository).
 
 **The following commands should be executed as the root user:**
