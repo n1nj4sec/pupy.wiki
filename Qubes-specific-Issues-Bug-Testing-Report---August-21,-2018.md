@@ -9,6 +9,8 @@ There are two issues:
 2. The VM crashes when it gets to "installing python packages". This may or may not be Qubes 3.2 specific.
 
 Note: This page is a work in progress. _Do not delete._
+Note 2: After each crash, VM was rebooted.
+
 # Exact steps to replicate environment:
 
 - Create fully updated Debian 9 Qubes PV VM with a docker install on Qubes 3.2.
@@ -56,5 +58,14 @@ Note: Change to `client/sources/build-docker.sh` is meant to solve issue 1. Does
 7. Run `qvm-prefs -s <vm-name> kernelopts "nopat vsyscall=emulate"` from Dom0 to enable vsyscall in VM.
 8. Revert changes to `client/sources/build-docker.sh`.
 9. Run: `./create-workspace.py pupyws`
+
+Result:
+- Crash
+
+10. Run `qvm-prefs -s <vm-name> kernelopts "nopat nokaslr vsyscall=emulate"`
+11. Run: `./create-workspace.py pupyws`
+
+Result:
+- Crash
 
 ?. (Proposed) Reboot computer, potentially assign the VM a fixed amount of RAM.
