@@ -68,4 +68,10 @@ Result:
 Result:
 - Crash
 
-?. (Proposed) Reboot computer, potentially assign the VM a fixed amount of RAM.
+12. Disable dynamic memory balancing for VM and set RAM to 2048MB.
+13. Run: `./create-workspace.py pupyws`
+
+Result:
+- Crash (much faster this time)
+
+?. (Proposed) Reboot computer.
