@@ -51,4 +51,6 @@ Result:
 - `client/sources/build-docker.sh: 20: client/sources/build-docker.sh: strace: not found`
 - Install runs normally for a bit before the next crash (slightly longer this time).
 
+Note: Change to `client/sources/build-docker.sh` is meant to solve issue 1. Does not solve crashing issue.
+
 7. (Proposed) Reboot computer, potentially assign the VM a fixed amount of RAM.
