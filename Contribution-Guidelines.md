@@ -7,7 +7,7 @@ These are general guidelines for opening productive issues. If you don't follow 
      - "It doesn't work" is not a helpful issue.
 - Please provide logs or detailed errors produced by the issue.
      - You can provide screenshots, code snippets, logs created by the `script <logfile>` command, asciinema recordings, etc.
-     - For detailed information about how to correctly format logs from these programs, see the logging section.
+     - For detailed information about how to correctly log output from these programs, see the logging section.
 - Use proper markdown formatting for code snippets with backticks.
      - See the [GitHub guide to Markdown](https://guides.github.com/features/mastering-markdown/).
 - For long code segments or logs, please create a [gist](https://gist.github.com) and paste the link to it in the issue.
