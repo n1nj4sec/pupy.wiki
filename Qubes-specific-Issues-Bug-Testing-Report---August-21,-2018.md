@@ -1,0 +1,20 @@
+# Overview:
+
+This is a bug testing report dealing with Qubes specific issues from #639 on the main project and #2 on the alxchk fork.
+
+There are two issues:
+
+
+1. `[+] Build sources-linux with toolchain alxchk/tc-linux64` fails with the error described in the issues. This is universal across Qubes versions.
+2. The VM crashes when it gets to "installing python packages". This may or may not be Qubes 3.2 specific.
+
+Note: This page is a work in progress. _Do not delete._
+# Exact steps to replicate environment:
+
+- Create fully updated Debian 9 Qubes PV VM with a docker install.
+- Install dependencies from the [installation page](https://github.com/n1nj4sec/pupy/wiki/Installation-(Debian-9)) for Debian 9.
+- Clone repository with: `git clone --recursive https://github.com/alxchk/pupy`
+
+# Testing:
+
+1. CD to cloned repo and run: `./create-workspace.py pupyws`
