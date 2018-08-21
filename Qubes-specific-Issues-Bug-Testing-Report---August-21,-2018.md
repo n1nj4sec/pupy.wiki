@@ -18,3 +18,17 @@ Note: This page is a work in progress. _Do not delete._
 # Testing:
 
 1. CD to cloned repo and run: `./create-workspace.py pupyws`
+
+Result: 
+
+```
+user@pupy-testbedV2:~/pupy$./create-workspace.py pupyws
+[+] Pupy at /home/user/pupy
+[+] Compile common templates
+/home/user/pupy
+
+[+] Build sources with toolchain alxchk/tc-windows
+[+] Install python packages
+```
+
+Followed by the VM crashing.
