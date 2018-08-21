@@ -32,7 +32,7 @@ These are general guidelines for opening productive issues. If you don't follow 
 - [Asciinema](https://asciinema.org/):
      - To install: `sudo pip3 install asciinema`
      - To record: `asciinema rec -i 2 <output-file>.cast`
-     - Run whichever command are required to reproduce the issue.
+     - Run whichever commands are required to reproduce the issue.
      - Type `exit` to stop the recording.
      - To upload: `asciinema upload <output-file>.cast`
      - Paste the resulting link into your issue.
