@@ -74,4 +74,27 @@ Result:
 Result:
 - Crash (much faster this time)
 
-?. (Proposed) Reboot computer.
+14. Reboot computer (host).
+15. Run: `./create-workspace.py pupyws`
+
+Result:
+
+```
+[+] Build sources with toolchain alxchk/tc-windows
+ERRO[0002] error waiting for container: context canceled 
+Error response from daemon: id already in use
+Traceback (most recent call last):
+  File "./create-workspace.py", line 168, in <module>
+    main()
+  File "./create-workspace.py", line 78, in main
+    ], env=env, cwd=os.path.join(args.pupy_git_folder, 'client'))
+  File "/usr/lib/python2.7/subprocess.py", line 186, in check_call
+    raise CalledProcessError(retcode, cmd)
+subprocess.CalledProcessError: Command '['/home/user/pupy/client/build-docker.sh']' returned non-zero exit status 1
+```
+
+16. `docker container prune`
+17. Run: `./create-workspace.py pupyws`
+
+Result:
+- Crash
