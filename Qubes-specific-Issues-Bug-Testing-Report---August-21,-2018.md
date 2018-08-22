@@ -98,3 +98,9 @@ subprocess.CalledProcessError: Command '['/home/user/pupy/client/build-docker.sh
 
 Result:
 - Crash
+
+18. Run: `./create-workspace.py pupyws` again.
+
+Result:
+
+- Crash
