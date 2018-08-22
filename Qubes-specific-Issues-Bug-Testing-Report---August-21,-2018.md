@@ -106,3 +106,8 @@ Result:
 - Crash
 
 19. Increase private storage size by 6GB, system storage size by 4GB, and RAM by 2GB.
+20. Run: `./create-workspace.py pupyws`
+
+Result:
+
+- Crash
