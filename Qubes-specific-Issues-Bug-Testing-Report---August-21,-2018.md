@@ -111,3 +111,10 @@ Result:
 Result:
 
 - Crash
+
+21. `sudo apt-get install openjdk-8-jre`
+22. `./create-workspace.py pupyws`
+
+Result:
+
+- Crash
