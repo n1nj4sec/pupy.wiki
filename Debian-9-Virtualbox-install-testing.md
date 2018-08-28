@@ -9,3 +9,4 @@ WIP:
 5. Enable PAE/NX in the virtual machine processor settings.
 6. Boot machine (default password: "osboxes.org", all accounts.)
 7. Run `apt update && apt upgrade` as root. (You may need to kill hung auto update processes, do `ps -aux | grep apt` for the list, kill as needed).
+8. Edit apt sources to install from mirror (broken on VM from osboxes)
