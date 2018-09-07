@@ -13,6 +13,7 @@ Three major components are required to use Pupy:
 The agent (2) and OS/CPU Python libraries (3) should be built using a special [environment](https://github.com/alxchk/docker-old-tc) to be able to work with many ABI combinations. The environment requires docker.
 
 ## Docker
+(If you don't want to compile the payloads and use pre-build packages, you can skip this part)
 
 **----- BEGIN IMPORTANT -----**
 
@@ -66,6 +67,11 @@ The script `pupy/create-workspace.py` will create a Python virutalenv in the sel
 ```
 git clone --recursive https://github.com/alxchk/pupy
 cd pupy && ./create-workspace.py pupyws
+```
+If you want a light installation without the build toolchain you can download pre-build templates : 
+```
+git clone --recursive https://github.com/alxchk/pupy
+cd pupy && ./create-workspace.py -DG pupyws
 ```
 
 After successful deployment Pupy can be used in the following ways:
