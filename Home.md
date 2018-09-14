@@ -7,6 +7,6 @@ Potential uses of Pupy:
 - Security research
 - Education
 - Penetration testing
-- Administration
+- System Administration
 - Privacy focused python projects requiring low disk footprints
 - And more...
