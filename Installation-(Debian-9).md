@@ -70,8 +70,8 @@ cd pupy && ./create-workspace.py pupyws
 ```
 If you want a light installation without the build toolchain you can download pre-build templates : 
 ```
-git clone --recursive https://github.com/alxchk/pupy
-cd pupy && ./create-workspace.py -DG pupyws
+wget https://github.com/n1nj4sec/pupy/releases/download/latest/payload_templates.txz
+tar xvf payload_templates.txz && mv payload_templates/* pupy/payload_templates/ && rm payload_templates.txz && rm -r payload_templates
 ```
 
 After successful deployment Pupy can be used in the following ways:
