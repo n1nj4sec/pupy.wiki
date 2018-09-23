@@ -49,8 +49,7 @@ Alternatively:
 2. Type `docker stop pupy` to shutdown the container.
 
 ## Starting Pupy
-1. `docker start pupy`
-2. `docker attach pupy`
+1. `docker start -ai pupy`
 
 # Additional notes:
 
