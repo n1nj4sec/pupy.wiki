@@ -22,10 +22,13 @@ For the most current information, please reference [Docker's official supported 
 3. As root, run: `chmod +x && ./docker_installer.sh`
 4. (Optional) If you wish to be able to execute Docker as a user other than root, run: `usermod -aG docker user`
 5. Once the Docker installation completes, run `docker pull alxchk/pupy:unstable` to pull the Pupy docker image.
-6. Start pupy in a Docker container: `docker run -it --entrypoint bash --name pupy -p 8443:8443 alxchk/pupy:unstable`
-7. Change directory to `/opt/pupy` and execute `./pupysh.py` to start the server.
-8. Provide a password to encrypt configuration when prompted.
-9. You have now successfully installed Pupy.
+6. Create projects folder. `mkdir -p /tmp/projects`.
+7. Start pupy in a Docker container: 
+```docker run -it --entrypoint /opt/pupy/pupysh.py -w /projects -v /tmp/projects:/projects -u pupy --name pupy -p 443:8443 alxchk/pupy:unstable```.
+Please note, that **-p 443:8443** specification of port mappings. You **can/should** change them according to your setup, permissions and so on.
+8. Set your external IP. `config set -w pupyd external YOUR_REAL_IP_HERE`. Docker uses own private network, so it may help pupy to provide correct defaults.
+9. Provide a password to encrypt configuration when prompted.
+10. You have now successfully installed Pupy.
 
 # Docker usage:
 ## Temporarily exiting the Docker container shell
@@ -40,7 +43,6 @@ To attach to the container again:
 
 If you would like to safely shut down the Pupy server and Docker container, please do the following:
 1. Type `exit` in Pupy shell.
-2. Type `exit` at the Docker prompt to stop the container.
 
 Alternatively:
 1. Hit Ctrl+p and Ctrl+q to escape the docker container shell.
@@ -49,7 +51,6 @@ Alternatively:
 ## Starting Pupy
 1. `docker start pupy`
 2. `docker attach pupy`
-3. Change directory to `/opt/pupy` and execute `./pupysh.py` to start the server.
 
 # Additional notes:
 
