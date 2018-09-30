@@ -1,6 +1,6 @@
 # Installing Pupy via Docker Compose:
 
-The recommended way to install Pupy is via Docker Compose. With with compose, it should be possible to run Pupy on any Docker-supported platform.
+The recommended way to install Pupy is via Docker Compose. With compose, it should be possible to run Pupy on any Docker-supported platform.
 
 > Docker is a software platform that allows you to build, test, and deploy applications quickly. Docker packages software into standardized units called containers that have everything the software needs to run including libraries, system tools, code, and runtime. Using Docker, you can quickly deploy and scale applications into any environment and know your code will run.
 
@@ -12,7 +12,7 @@ The recommended way to install Pupy is via Docker Compose. With with compose, it
 - Fedora
 - Ubuntu
 
-We only maintain installation instructions for Debian-based Linux hosts. Please adapt these instructions for all other platforms. 
+We only maintain installation instructions for Debian 9 and Kali Linux hosts. Please adapt these instructions for all other platforms.
 
 For the most current information, please reference [Docker's official supported platforms](https://docs.docker.com/install/#supported-platforms).
 
@@ -24,11 +24,11 @@ For the most current information, please reference [Docker's official supported 
 3. Start pupy.
     - Run `./pupy_start_compose.sh` from the pupy subdirectory.
 
-# Docker usage:
+# Compose usage:
 ## Temporarily exiting the Docker container shell
 
 To detach from the current container:
-- Hit Ctrl+p and Ctrl+q
+- Hit `Ctrl+pq`
 
 To attach to the container again:
 - Type `docker attach pupy`
@@ -39,16 +39,12 @@ If you would like to safely shut down the Pupy server and Docker container, plea
 1. Type `exit` in Pupy shell.
 
 Alternatively:
-1. Hit Ctrl+p and Ctrl+q to escape the docker container shell.
+1. Hit `ctrl+pq` to escape the docker container shell.
 2. Type `docker stop pupy` to shutdown the container.
 
 ## Starting Pupy
-1. `docker start -ai pupy`
+1. `./pupy_start_compose.sh`
 
 # Additional notes:
 
 These instructions are only a brief overview of some of the possible docker commands and configurations. If you are not familiar with the platform, it is highly recommended to review the [documentation](https://docs.docker.com/get-started/).
-
-## Docker Compose
-
-In the future, installation will be highly automated via Docker Compose.
