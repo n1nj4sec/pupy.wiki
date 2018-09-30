@@ -18,7 +18,7 @@ For the most current information, please reference [Docker's official supported 
 
 ## Installation:
 1. Clone the repository.
-    - Until compose support is merged upstream, please clone https//github.com/Strazzom/pupy.
+    - Until compose support is merged upstream, please clone [this repository](https//github.com/Strazzom/pupy).
 2. Install all dependencies and configure environment.
     - `./install.sh`
 3. Start pupy.
