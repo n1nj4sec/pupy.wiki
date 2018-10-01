@@ -23,6 +23,7 @@ For the most current information, please reference [Docker's official supported 
     - `./install.sh`
 3. Start pupy.
     - Run `./pupy_start_compose.sh` from the pupy subdirectory.
+        - Note: If you receive [this](https://techoverflow.net/2017/03/01/solving-docker-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket/) error, you need to log out and back in.
 
 # Compose usage:
 ## Temporarily exiting the Docker container shell
