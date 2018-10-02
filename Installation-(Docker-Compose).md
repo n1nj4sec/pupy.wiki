@@ -21,6 +21,7 @@ For the most current information, please reference [Docker's official supported 
     - Until compose support is merged upstream, please clone [this repository](https//github.com/alxchk/pupy).
 2. Install all dependencies and configure environment.
     - `./install.sh`
+        - Note: For unsupported operating systems, please adapt the install script to download and install dependencies for your platform.
 3. Start pupy.
     - Run `./start-compose.sh` from the pupy subdirectory.
         - Note: If you receive [this](https://techoverflow.net/2017/03/01/solving-docker-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket/) error, you need to log out and back in. This will only happen right after installation.
