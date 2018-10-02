@@ -23,13 +23,6 @@ These are general guidelines for opening productive issues. If you don't follow 
 
 ## Logging:
 
-- Script:
-     - `script <output-log-file>`
-     - Run whichever commands are required to reproduce the issue.
-     - Type `exit`
-     - Copy the contents of the output file and create a gist.
-     - Paste that gist into your issue.
-
 - [Asciinema](https://asciinema.org/):
      - To install: `sudo pip3 install asciinema`
      - To record: `asciinema rec -i 2 <output-file>.cast`
@@ -37,6 +30,13 @@ These are general guidelines for opening productive issues. If you don't follow 
      - Type `exit` to stop the recording.
      - To upload: `asciinema upload <output-file>.cast`
      - Paste the resulting link into your issue.
+
+- Script:
+     - `script <output-log-file>`
+     - Run whichever commands are required to reproduce the issue.
+     - Type `exit`
+     - Copy the contents of the output file and create a gist.
+     - Paste that gist into your issue.
 
 - Strace:
      - Run `strace -ff -o <output-file> <program to run and arguments for it>`
