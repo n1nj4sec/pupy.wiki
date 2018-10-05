@@ -5,6 +5,10 @@ These are general guidelines for opening productive issues. If you don't follow 
 ## _Mandatory_ requirements:
 - Please be as detailed as possible.
      - "It doesn't work" is not a helpful issue.
+     - Provide information about your environment:
+         - What OS are you running (must be [officially supported](https://github.com/n1nj4sec/pupy/wiki/Supported-Operating-Systems))
+         - How did you install Pupy? I.e. Docker compose (standard way to install), virtualenv, or the pre-built Docker image?
+         - What specific commit are you using? Did you pull the latest version of Pupy from the master branch before running it?
 - Please provide logs or detailed errors produced by the issue.
      - You can provide screenshots, code snippets, logs created by the `script <logfile>` command, asciinema recordings, etc.
      - For detailed information about how to correctly log output from these programs, see the logging section.
