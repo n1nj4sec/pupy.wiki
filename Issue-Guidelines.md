@@ -17,7 +17,7 @@ These are general guidelines for opening productive issues. If you don't follow 
      - See the [GitHub guide to Markdown](https://guides.github.com/features/mastering-markdown/).
 - For long code segments or logs, please create a [gist](https://gist.github.com) and paste the link to it in the issue.
 - Ensure that you are using a [supported operating system](https://github.com/n1nj4sec/pupy/wiki/Supported-Operating-Systems).
-- Before reporting an issue, please update your OS and verify that it is still an issue afterwards.
+- Before reporting an issue, please update your OS, pull the latest commit and verify that it is still an issue afterwards.
 
 
 ## Optional guidelines:
