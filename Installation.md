@@ -62,18 +62,13 @@ apt-get install git libssl1.0-dev libffi-dev python-dev \
 
 ## Pupy setup 
 **The following commands should be executed as a non-root user:**
-
+```
+git clone --recursive https://github.com/n1nj4sec/pupy
+cd pupy
+```
 The script `pupy/create-workspace.py` will create a Python virutalenv in the selected folder (pupyws in our example). The script also will create symlinks to pupysh at `~/.local/bin`.
-
-```
-git clone --recursive https://github.com/alxchk/pupy
-cd pupy && ./create-workspace.py pupyws
-```
-If you want a light installation without the build toolchain you can download pre-build templates : 
-```
-wget https://github.com/n1nj4sec/pupy/releases/download/latest/payload_templates.txz
-tar xvf payload_templates.txz && mv payload_templates/* pupy/payload_templates/ && rm payload_templates.txz && rm -r payload_templates
-```
+* If you want a light installation without the build toolchain run: `python create-workspace.py -DG pupyw`
+* Otherwise run `./create-workspace.py pupyws`
 
 After successful deployment Pupy can be used in the following ways:
 1. `export PATH=$PATH:~/.local/bin; pupysh`
