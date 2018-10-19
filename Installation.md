@@ -51,6 +51,11 @@ For the following command, the actual username should be substituted for `<usern
 ```
 usermod -aG docker <username>
 ```
+To compile clients, run: 
+```
+cd client
+./build-docker.sh linux64 sources-linux
+```
 
 ## Pupysh system-wide dependencies
 **The following commands should be executed as the root user:**
