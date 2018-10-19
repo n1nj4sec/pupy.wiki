@@ -19,7 +19,7 @@ The agent (2) and OS/CPU Python libraries (3) should be built using a special [e
 # Debian/Ubuntu
 
 ## Docker
-__If you don't want to compile the payloads and use pre-build packages, you can skip this part__
+__If you don't want to compile the payloads and use pre-build packages, you can skip this part and go directly [there](https://github.com/n1nj4sec/pupy/wiki/Installation#pupysh-system-wide-dependencies).__
 
 **----- BEGIN IMPORTANT -----**
 
