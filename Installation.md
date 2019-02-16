@@ -102,7 +102,7 @@ For the most current information, please reference [Docker's official supported 
 ## Installation:
 
 1. Clone the repository.
-    - Until compose support is merged upstream, please clone [this repository](https//github.com/alxchk/pupy).
+    - Until compose support is merged upstream, please clone [this repository](https://github.com/alxchk/pupy).
 2. Install all dependencies and configure environment.
     - `./install.sh`
         - Note: For unsupported operating systems, please adapt the install script to download and install dependencies for your platform.
