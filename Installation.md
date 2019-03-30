@@ -63,7 +63,7 @@ Where linux64 is the toolchain [name](https://github.com/alxchk/docker-old-tc) a
 
 ```
 apt-get install git libssl1.0-dev libffi-dev python-dev \
-	python-pip build-essentials swig tcpdump python-virtualenv
+	python-pip build-essential swig tcpdump python-virtualenv
 ```
 
 ## Pupy setup 
