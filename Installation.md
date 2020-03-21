@@ -73,7 +73,7 @@ git clone --recursive https://github.com/n1nj4sec/pupy
 cd pupy
 ```
 The script `pupy/create-workspace.py` will create a Python virutalenv in the selected folder (pupyws in our example). The script also will create symlinks to pupysh at `~/.local/bin`.
-* If you want a light installation without the build toolchain run: `python create-workspace.py -DG pupyw`
+* If you want a light installation without the build toolchain run: `python create-workspace.py -DG pupyws`
 * Otherwise run `./create-workspace.py pupyws`
 
 After successful deployment Pupy can be used in the following ways:
