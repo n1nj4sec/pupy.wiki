@@ -1,4 +1,9 @@
 # Installation
+
+**WARNING**
+
+Installation instructions a bit outdated
+
 1. [Debian/Ubuntu](#debianubuntu)
 2. [Docker Compose](#docker-compose)
 
