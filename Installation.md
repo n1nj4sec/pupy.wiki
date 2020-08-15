@@ -21,7 +21,6 @@ The agent (2) and OS/CPU Python libraries (3) should be built using a special [e
 # Debian/Ubuntu
 
 ## Docker
-__If you don't want to compile the payloads and use pre-build packages, you can skip this part and go directly [there](https://github.com/n1nj4sec/pupy/wiki/Installation#pupysh-system-wide-dependencies).__
 
 **----- BEGIN IMPORTANT -----**
 
@@ -75,8 +74,6 @@ git clone --recursive https://github.com/n1nj4sec/pupy
 cd pupy
 ```
 The script `pupy/create-workspace.py` will create a Python virutalenv in the selected folder (pupyws in our example). The script also will create symlinks to pupysh at `~/.local/bin`.
-* If you want a light installation without the build toolchain run: `python create-workspace.py -DG pupyws`
-* Otherwise run `./create-workspace.py pupyws`
 
 After successful deployment Pupy can be used in the following ways:
 1. `export PATH=$PATH:~/.local/bin; pupysh`
