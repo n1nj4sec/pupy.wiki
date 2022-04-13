@@ -1,5 +1,3 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
-
 # Pupy Overview:
 Pupy is an open source multi-platform remote administration tool and post-exploitation framework. It is highly modular, supporting a wide range of operating systems, payload formats and network transports. It is capable of executing entirely from memory and leaving no trace on disk. 
 
