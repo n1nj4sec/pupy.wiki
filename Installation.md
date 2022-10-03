@@ -1,6 +1,6 @@
 # Installation
 
-**WARNING**
+**Guide**
 
 [For Windows Download installer](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
 
