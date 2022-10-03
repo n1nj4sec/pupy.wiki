@@ -1,9 +1,3 @@
-# Installation
-
-**Guide**
-
-[For Windows Download installer](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
-
 # High level overview
 
 Three major components are required to use Pupy:
