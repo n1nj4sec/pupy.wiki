@@ -2,7 +2,7 @@
 
 **WARNING**
 
-Installation instructions are a bit outdated
+[For Windows Download installer](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
 
 # High level overview
 
