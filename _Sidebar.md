@@ -16,4 +16,3 @@
 2. [Writing a module](https://github.com/n1nj4sec/pupy/wiki/Writing-a-module)
 3. [Bug testing](https://github.com/n1nj4sec/pupy/wiki/Bug-Testing-Report:-August-3rd,-2018)
 4. [Issue Guidelines](https://github.com/n1nj4sec/pupy/wiki/Issue-Guidelines)
-test
