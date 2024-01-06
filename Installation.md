@@ -76,4 +76,4 @@ After successful deployment Pupy can be used in the following ways:
 
 ## Additional notes:
 
-These instructions are only a brief overview of some of the possible docker commands and configurations. If you are not familiar with the platform, it is highly recommended to review the [documentation](https://docs.docker.com/get-started/).
+These instructions are only a brief overview of some of the possible docker commands and configurations. If you are not familiar with the platform, it is highly recommended to review the [documentation](https://docs.docker.com/get-started/).qsdqsd
